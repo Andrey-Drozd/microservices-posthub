@@ -1,0 +1,5 @@
+ALTER TABLE action_logs
+    ADD COLUMN IF NOT EXISTS correlation_id VARCHAR(64);
+
+ALTER TABLE action_logs
+    ADD COLUMN IF NOT EXISTS event_version VARCHAR(10) NOT NULL DEFAULT 'v1';

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.posthub</groupId>
+    <artifactId>service-post-hub</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>service-post-hub</name>
+    <description>PostHub monorepo aggregator (no code)</description>
+    <modules>
+        <module>shared/posthub-contract</module>
+        <module>apps/gateway-service</module>
+        <module>apps/iam-service</module>
+        <module>apps/audit-service</module>
+        <module>apps/post-service</module>
+        <module>apps/comment-service</module>
+    </modules>
+</project>
