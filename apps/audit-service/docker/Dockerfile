@@ -19,7 +19,7 @@ COPY apps/audit-service/src ./apps/audit-service/src
 RUN --mount=type=cache,target=/root/.m2 \
     mvn -q -pl apps/audit-service -am -DskipTests package
 
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:25-jre
 
 WORKDIR /srv
 
