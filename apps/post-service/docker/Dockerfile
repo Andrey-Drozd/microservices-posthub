@@ -19,7 +19,7 @@ COPY apps/post-service/src ./apps/post-service/src
 RUN --mount=type=cache,target=/root/.m2 \
     mvn -q -pl apps/post-service -am -DskipTests package
 
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:25-jre
 
 WORKDIR /srv
 
